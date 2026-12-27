@@ -1,26 +1,16 @@
-name: build-and-test
+name: tests
 on:
-  pull_request:
-    branches: [main]
   push:
-    branches: [main]
+    branches-ignore: [main]
   workflow_dispatch:
+
 jobs:
-  test:
-    name: build-and-test
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: 'lts/*'
-      - name: Install dependencies
-        run: yarn
-      - name: Building
-        run: yarn build
-      - name: Testing
-        run: yarn test
+  yarn-lockfile-check:
+    uses: salesforcecli/github-workflows/.github/workflows/lockFileCheck.yml@main
+  # Since the Windows unit tests take much longer, we run the linux unit tests first and then run the windows unit tests
+  linux-unit-tests:
+    needs: yarn-lockfile-check
+    uses: salesforcecli/github-workflows/.github/workflows/unitTestsLinux.yml@main
+  windows-unit-tests:
+    needs: linux-unit-tests
+    uses: salesforcecli/github-workflows/.github/workflows/unitTestsWindows.yml@main
