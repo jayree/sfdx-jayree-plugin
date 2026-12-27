@@ -1,11 +1,6 @@
 {
   "exclude-scripts": ["test:command-reference", "test:deprecation-policy", "test:json-schema", "link-check"],
-  "devDepOverrides": [
-    "prettier",
-    "pretty-quick",
-    "typedoc",
-    "typedoc-plugin-missing-exports",
-    "eslint-config-salesforce-license"
-  ],
-  "strict": true
+  "devDepOverrides": ["prettier", "pretty-quick", "husky"],
+  "strict": true,
+  "exclude-files": ["eslint.config.mjs"]
 }
