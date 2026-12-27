@@ -1,3 +1,10 @@
+## [4.8.241](https://github.com/jayree/sfdx-jayree-plugin/compare/v4.8.240...4.8.241) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump follow-redirects from 1.16.1 to 1.16.3 ([#2200](https://github.com/jayree/sfdx-jayree-plugin/issues/2200)) ([6d1e38c](https://github.com/jayree/sfdx-jayree-plugin/commit/6d1e38cc89da30225038af9415a55ca028982a35))
+
 ## [4.8.240](https://github.com/jayree/sfdx-jayree-plugin/compare/v4.8.239...v4.8.240) (2026-10-30)
 
 
