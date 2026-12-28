@@ -4,12 +4,21 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      day: 'friday'
+      # after the other plugins, so that their new releases are picked up
+      day: 'monday'
       time: '10:00'
+      timezone: 'Europe/Berlin'
     versioning-strategy: 'increase'
+    cooldown:
+      exclude:
+        - '@jayree/*'
+        - 'oclif-plugin-update-notifier'
+        - '@salesforce/source-deploy-retrieve'
+        - '@salesforce/source-tracking'
+        - 'isomorphic-git'
     labels:
       - 'dependencies'
-    open-pull-requests-limit: 15
+    open-pull-requests-limit: 50
     pull-request-branch-name:
       separator: '-'
     commit-message:
@@ -19,4 +28,11 @@ updates:
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
-      interval: 'daily'
+      interval: 'weekly'
+      day: 'saturday'
+      time: '22:00'
+      timezone: 'Europe/Berlin'
+    # 'chore' does not trigger a release
+    commit-message:
+      prefix: 'chore'
+      include: 'scope'
