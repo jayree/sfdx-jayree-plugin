@@ -9,7 +9,7 @@
     "@jayree/sfdx-plugin-manifest": "^6.6.13",
     "@jayree/sfdx-plugin-org": "^2.1.7",
     "@jayree/sfdx-plugin-prettier": "^2.0.0",
-    "@jayree/sfdx-plugin-source": "^2.0.27"
+    "@jayree/sfdx-plugin-source": "^2.0.30"
   },
   "devDependencies": {
     "@oclif/plugin-help": "^7.0.16",

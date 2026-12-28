@@ -1226,7 +1226,7 @@
   resolved "https://registry.yarnpkg.com/@istanbuljs/schema/-/schema-0.1.3.tgz#e45e384e4b8ec16bce2fd903af78450f6bf7ec98"
   integrity sha512-ZXRY4jNvVgSVQ8DL3LTcakaAtXwTVUxE81hslsyD2AtoXW/wVob10HkOJ1X/pAlcI7D+2YoZKg5do8G/w6RYgA==
 
-"@jayree/changelog@^1.2.48", "@jayree/changelog@^1.2.53", "@jayree/changelog@^1.2.54":
+"@jayree/changelog@^1.2.53", "@jayree/changelog@^1.2.54":
   version "1.2.54"
   resolved "https://registry.yarnpkg.com/@jayree/changelog/-/changelog-1.2.54.tgz#d1471f2a72044ca51116fd7ffb6344956e0dd673"
   integrity sha512-Ov9elF3Q+iQcOxhKVDKt4Fm/txeWPWasnXDOa07zZwaE8mQ/lJaeNWWh0SGMv3Ok0i5XZevQ00Ryz6uDGLMUvA==
@@ -1305,12 +1305,12 @@
     prettier-plugin-apex "^2.3.0"
     tslib "^2.8.1"
 
-"@jayree/sfdx-plugin-source@^2.0.27":
-  version "2.0.27"
-  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-source/-/sfdx-plugin-source-2.0.27.tgz#cd917c14b098b59e8950bf5cee1f8e422265280d"
-  integrity sha512-r3VUVFrPTv0j3PETPjcqMxQsz/Br0Mu+bD9cIWjzKInrxpWsajtdIycG1m04Hkg26D45ANGac8QatMOEG9B9WA==
+"@jayree/sfdx-plugin-source@^2.0.30":
+  version "2.0.30"
+  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-source/-/sfdx-plugin-source-2.0.30.tgz#0ee9e08b8ced2bfb8ad96f7de41ffe2082e03eb8"
+  integrity sha512-qrl8/Kak5t/3e3AWGerCP+swjWfkRO5XUdzhiu7Htv6axbvOEqU6/eQMPUNpijNiHjPZkaEH4VqLIbyMaSGp5Q==
   dependencies:
-    "@jayree/changelog" "^1.2.48"
+    "@jayree/changelog" "^1.2.54"
     "@oclif/core" "^5.1.20"
     "@salesforce/core" "^9.8.3"
     "@salesforce/kit" "^4.0.12"
@@ -1318,10 +1318,10 @@
     "@salesforce/source-deploy-retrieve" "^13.20.0"
     "@salesforce/source-tracking" "^8.1.17"
     "@salesforce/ts-types" "^3.2.3"
-    ansis "^4.5.0"
+    ansis "^4.6.1"
     debug "^4.4.3"
     deep-object-diff "^1.1.9"
-    fast-xml-parser "^5.12.1"
+    fast-xml-parser "^5.12.2"
     fs-extra "^11.4.0"
     globby "^16.2.4"
     object-path "^0.11.8"
@@ -3188,7 +3188,7 @@ ansis@^3.16.0, ansis@^3.17.0, ansis@^3.3.2:
   resolved "https://registry.yarnpkg.com/ansis/-/ansis-3.17.0.tgz#fa8d9c2a93fe7d1177e0c17f9eeb562a58a832d7"
   integrity sha512-0qWUglt9JEqLFr3w1I1pbrChn1grhaiAR2ocX1PP/flRmxgtwTzPFFFnfIlD6aMOLQZgSuCRlidD70lvx8yhzg==
 
-ansis@^4.5.0:
+ansis@^4.6.1:
   version "4.6.1"
   resolved "https://registry.yarnpkg.com/ansis/-/ansis-4.6.1.tgz#1bc659d127b02551875d3200e911bd25786a551c"
   integrity sha512-9t65sqMkQmFgnUfOoohPxiS5Smax/Gl/u4QvNCupaKrjsy4w9Xx7/UIiSSePlFsLfYZgjkjOYFcCmXl3+1ReBg==
