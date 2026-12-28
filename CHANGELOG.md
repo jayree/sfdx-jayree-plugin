@@ -1,3 +1,10 @@
+## [4.8.248](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.247...4.8.248) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#2194](https://github.com/jayree/sfdx-jayree-plugin/issues/2194)) ([56f1500](https://github.com/jayree/sfdx-jayree-plugin/commit/56f150042cd8c4de60e019facba2eab7a7b62f1a))
+
 ## [4.8.247](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.246...4.8.247) (2026-12-28)
 
 
