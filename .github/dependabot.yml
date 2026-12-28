@@ -19,6 +19,20 @@ updates:
     labels:
       - 'dependencies'
     open-pull-requests-limit: 50
+    groups:
+      # one pull request for all minor and patch updates of development dependencies
+      dev-dependencies:
+        dependency-type: 'development'
+        update-types:
+          - 'minor'
+          - 'patch'
+        # packages with a file in patches/ may need manual work, so they stay separate
+        exclude-patterns:
+          - '@salesforce/dev-config'
+          - '@salesforce/dev-scripts'
+          - 'eslint-config-salesforce-typescript'
+          - 'eslint-plugin-header'
+          - 'oclif'
     pull-request-branch-name:
       separator: '-'
     commit-message:
