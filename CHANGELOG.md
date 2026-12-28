@@ -1,3 +1,10 @@
+## [4.8.251](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.250...4.8.251) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#2196](https://github.com/jayree/sfdx-jayree-plugin/issues/2196)) ([1da2f09](https://github.com/jayree/sfdx-jayree-plugin/commit/1da2f09a699448df73b2d29cc070d693df4d441a))
+
 ## [4.8.250](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.249...4.8.250) (2026-12-28)
 
 
