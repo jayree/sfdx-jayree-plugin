@@ -28,7 +28,7 @@
     "nock": "^15.0.7",
     "oclif": "^6.0.22",
     "patch-package": "^8.0.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "pretty-quick": "^4.2.2",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
