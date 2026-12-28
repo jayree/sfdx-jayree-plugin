@@ -1,3 +1,10 @@
+## [4.8.247](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.246...4.8.247) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump ws from 8.22.0 to 8.23.4 ([#2188](https://github.com/jayree/sfdx-jayree-plugin/issues/2188)) ([bd287f9](https://github.com/jayree/sfdx-jayree-plugin/commit/bd287f92621c4b35e7ab86dd686a181af2edbc8d))
+
 ## [4.8.246](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.245...4.8.246) (2026-12-28)
 
 
