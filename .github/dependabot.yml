@@ -4,9 +4,9 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      # after the other plugins, so that their new releases are picked up
-      day: 'monday'
-      time: '10:00'
+      # last in the week, so that the new releases of all plugins are picked up
+      day: 'thursday'
+      time: '22:00'
       timezone: 'Europe/Berlin'
     versioning-strategy: 'increase'
     cooldown:
@@ -18,7 +18,21 @@ updates:
         - 'isomorphic-git'
     labels:
       - 'dependencies'
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 5
+    groups:
+      # one pull request for all minor and patch updates of development dependencies
+      dev-dependencies:
+        dependency-type: 'development'
+        update-types:
+          - 'minor'
+          - 'patch'
+        # packages with a file in patches/ may need manual work, so they stay separate
+        exclude-patterns:
+          - '@salesforce/dev-config'
+          - '@salesforce/dev-scripts'
+          - 'eslint-config-salesforce-typescript'
+          - 'eslint-plugin-header'
+          - 'oclif'
     pull-request-branch-name:
       separator: '-'
     commit-message:
@@ -29,7 +43,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      day: 'saturday'
+      # same day as the npm updates
+      day: 'thursday'
       time: '22:00'
       timezone: 'Europe/Berlin'
     # 'chore' does not trigger a release

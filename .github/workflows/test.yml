@@ -4,6 +4,11 @@ on:
     branches-ignore: [main]
   workflow_dispatch:
 
+# a new commit on a branch makes the running tests of the previous one obsolete
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   yarn-lockfile-check:
     uses: salesforcecli/github-workflows/.github/workflows/lockFileCheck.yml@main
