@@ -1,3 +1,16 @@
+## [5.0.0](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.257...5.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* raises minimum Node.js to >=22.0.0
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+
+### Features
+
+* require Node.js >=22.0.0 ([#2216](https://github.com/jayree/sfdx-jayree-plugin/issues/2216)) ([cb069f7](https://github.com/jayree/sfdx-jayree-plugin/commit/cb069f7d04309cb96f10d211270f941878c844a7))
+
 ## [4.8.257](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.256...4.8.257) (2026-12-28)
 
 
