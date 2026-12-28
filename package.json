@@ -8,7 +8,7 @@
   "dependencies": {
     "@jayree/sfdx-plugin-manifest": "^6.6.4",
     "@jayree/sfdx-plugin-org": "^2.1.7",
-    "@jayree/sfdx-plugin-prettier": "^1.3.204",
+    "@jayree/sfdx-plugin-prettier": "^2.0.0",
     "@jayree/sfdx-plugin-source": "^2.0.27"
   },
   "devDependencies": {
@@ -34,7 +34,7 @@
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=22.0.0"
   },
   "files": [
     "/CHANGELOG.md",
