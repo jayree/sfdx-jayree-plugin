@@ -1,3 +1,10 @@
+## [4.8.250](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.249...4.8.250) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([#2197](https://github.com/jayree/sfdx-jayree-plugin/issues/2197)) ([907f6fa](https://github.com/jayree/sfdx-jayree-plugin/commit/907f6fa2bff8035e53cf4a1c6108c1c95283d4f4))
+
 ## [4.8.249](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.248...4.8.249) (2026-12-28)
 
 
