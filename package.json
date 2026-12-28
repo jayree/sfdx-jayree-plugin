@@ -26,7 +26,7 @@
     "eslint-plugin-sf-plugin": "^3.0.4",
     "husky": "^9.1.7",
     "nock": "^15.0.7",
-    "oclif": "^6.0.15",
+    "oclif": "^6.0.22",
     "patch-package": "^8.0.1",
     "prettier": "^3.9.10",
     "pretty-quick": "^4.2.2",
