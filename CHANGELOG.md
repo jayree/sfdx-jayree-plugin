@@ -1,3 +1,10 @@
+## [4.8.254](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.253...4.8.254) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/sfdx-plugin-org from 2.0.20 to 2.1.5 ([#2204](https://github.com/jayree/sfdx-jayree-plugin/issues/2204)) ([d526b96](https://github.com/jayree/sfdx-jayree-plugin/commit/d526b96688c889f7c17c7777fef879ff9047f74a))
+
 ## [4.8.253](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.252...4.8.253) (2026-12-28)
 
 
