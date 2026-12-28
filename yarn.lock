@@ -1257,32 +1257,32 @@
     graceful-fs "^4.2.12"
     isomorphic-git "1.45.16"
 
-"@jayree/sfdx-plugin-org@^2.0.12":
-  version "2.0.12"
-  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-org/-/sfdx-plugin-org-2.0.12.tgz#dd20eb3b8cb9a85e1ae6d23d56c1c0ce5cbe5e71"
-  integrity sha512-WRXfESB4opRUh6V3d/aXQ2nrZX+6emghK1KGBgRJCSVRGvYmQvP1bG4Ms1s5EotffdWHz04vBBqusAz3CPTRxA==
+"@jayree/sfdx-plugin-org@^2.0.20":
+  version "2.0.20"
+  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-org/-/sfdx-plugin-org-2.0.20.tgz#90470848a0b4ac80883795721fedaef62201e27e"
+  integrity sha512-AEuQngiNd3ZQMsPxjerqWt2bv7Dby4zIxTH99Bbec6SR0AXPYbTF4JscCX446LOOApLTgtbbeaoptc4eEKSr4w==
   dependencies:
-    "@jayree/changelog" "^1.2.43"
-    "@jsforce/jsforce-node" "^3.12.0"
-    "@listr2/prompt-adapter-enquirer" "^4.4.3"
-    "@oclif/core" "^5.1.7"
-    "@salesforce/core" "^9.1.9"
-    "@salesforce/sf-plugins-core" "^13.0.7"
-    "@salesforce/source-deploy-retrieve" "^13.6.0"
-    "@salesforce/ts-types" "^3.2.2"
+    "@jayree/changelog" "^1.2.47"
+    "@jsforce/jsforce-node" "^3.13.4"
+    "@listr2/prompt-adapter-enquirer" "^4.4.4"
+    "@oclif/core" "^5.1.12"
+    "@salesforce/core" "^9.4.5"
+    "@salesforce/sf-plugins-core" "^13.0.9"
+    "@salesforce/source-deploy-retrieve" "^13.14.1"
+    "@salesforce/ts-types" "^3.2.4"
     chalk "^6.0.1"
     cli-progress "^3.12.0"
-    cli-truncate "^6.1.1"
+    cli-truncate "^6.2.0"
     debug "^4.4.3"
     enquirer "^2.4.1"
     fs-extra "^11.4.1"
     is-docker "^4.0.0"
     is-wsl "^3.1.1"
-    listr2 "^11.4.0"
+    listr2 "^11.4.1"
     log-update "^8.0.0"
-    playwright-chromium "^1.64.1"
-    tabletojson "4.1.16"
-    tslib "^2.8.1"
+    playwright-chromium "^1.65.1"
+    tabletojson "4.1.17"
+    tslib "^2.9.1"
     wrap-ansi "^10.0.2"
 
 "@jayree/sfdx-plugin-prettier@^1.3.196":
@@ -1669,10 +1669,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@jsforce/jsforce-node@^3.10.17", "@jsforce/jsforce-node@^3.12.0":
-  version "3.12.0"
-  resolved "https://registry.yarnpkg.com/@jsforce/jsforce-node/-/jsforce-node-3.12.0.tgz#2760066d181dba76dd748b0d9e9274e94bb40e98"
-  integrity sha512-c13YUjHhXg7+oTK4g1loStb/psJ0Xy5TP6mQbtRgr4R5mOe9AmPcmHBSbxsn90Enep3J4/omt20AvMkhhtDFSw==
+"@jsforce/jsforce-node@^3.10.17", "@jsforce/jsforce-node@^3.12.0", "@jsforce/jsforce-node@^3.13.4":
+  version "3.13.4"
+  resolved "https://registry.yarnpkg.com/@jsforce/jsforce-node/-/jsforce-node-3.13.4.tgz#4cf089352dae4a2173fd6324d2b60f6391f38f1f"
+  integrity sha512-qAaK03OwByrCfSNj4Rz/1kLOZtHFaLujqvlEMCG+I+8ypT3FcBKX/1xNnYCp399ThrmSIyKk+LRwwpCJSXNe1Q==
   dependencies:
     "@sindresorhus/is" "^4"
     base64url "^3.0.1"
@@ -1864,10 +1864,10 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@listr2/prompt-adapter-enquirer@^4.4.3":
-  version "4.4.3"
-  resolved "https://registry.yarnpkg.com/@listr2/prompt-adapter-enquirer/-/prompt-adapter-enquirer-4.4.3.tgz#a122bd2976686459c264b2b4b4ed9c4feafaa677"
-  integrity sha512-7P0Kh6Df8gO2pv0gMBNXfyD2GcRdgF1VDlIL6afdp4QJLeo+DVhR3BfYLsL0krMcWvCe/V7gqE+POePLVBiDeg==
+"@listr2/prompt-adapter-enquirer@^4.4.4":
+  version "4.4.4"
+  resolved "https://registry.yarnpkg.com/@listr2/prompt-adapter-enquirer/-/prompt-adapter-enquirer-4.4.4.tgz#24459dc635bb8af7b1591248c6533c345a9fc37c"
+  integrity sha512-eGXRAnw7soA7wjDxuFZO4r35cdjYGUEqd5eeLj0fpzXd8Kz+tP+KP8UKQtVu4ZixoFNiOSRAYeKfQb3x1iJ2Xw==
 
 "@mswjs/interceptors@^0.45.14":
   version "0.45.16"
@@ -2064,7 +2064,7 @@
     ts-retry-promise "^0.8.1"
     zod "^4.1.12"
 
-"@salesforce/core@^9.1.10", "@salesforce/core@^9.1.9", "@salesforce/core@^9.4.0", "@salesforce/core@^9.4.1", "@salesforce/core@^9.6.0", "@salesforce/core@^9.8.0":
+"@salesforce/core@^9.1.10", "@salesforce/core@^9.4.0", "@salesforce/core@^9.4.1", "@salesforce/core@^9.4.5", "@salesforce/core@^9.6.0", "@salesforce/core@^9.8.0":
   version "9.8.3"
   resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.8.3.tgz#63743eec814c1b3f1bac8c494e872f256bc78213"
   integrity sha512-irHcCqBE8GliL5j2QDmwjsWbCe5tQmxPd8p9aj9kJp1S9tVDUjKjo0hBEsW6ZrsVJZaxkukL2yYn2r1iQNfcig==
@@ -2237,7 +2237,7 @@
   resolved "https://registry.yarnpkg.com/@salesforce/ts-types/-/ts-types-2.0.12.tgz#60420622812a7ec7e46d220667bc29b42dc247ff"
   integrity sha512-BIJyduJC18Kc8z+arUm5AZ9VkPRyw1KKAm+Tk+9LT99eOzhNilyfKzhZ4t+tG2lIGgnJpmytZfVDZ0e2kFul8g==
 
-"@salesforce/ts-types@^3.2.0", "@salesforce/ts-types@^3.2.2", "@salesforce/ts-types@^3.2.3", "@salesforce/ts-types@^3.2.4":
+"@salesforce/ts-types@^3.2.0", "@salesforce/ts-types@^3.2.3", "@salesforce/ts-types@^3.2.4":
   version "3.2.4"
   resolved "https://registry.yarnpkg.com/@salesforce/ts-types/-/ts-types-3.2.4.tgz#783db051f0f95a23647934efc521cf1ad31dcdbd"
   integrity sha512-kTzgXQbOdon0gJFwdHQ+A+UvMR/E3zzlj6O1Wyl5//waq7OSNjspB49y9LrZefIyqHV+ACfB9/aWBJ9aSKMrvQ==
@@ -3144,6 +3144,11 @@ ansi-styles@^6.2.3:
   resolved "https://registry.yarnpkg.com/ansi-styles/-/ansi-styles-6.2.3.tgz#c044d5dcc521a076413472597a1acb1f103c4041"
   integrity sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==
 
+ansi-styles@^7.0.0:
+  version "7.0.0"
+  resolved "https://registry.yarnpkg.com/ansi-styles/-/ansi-styles-7.0.0.tgz#859089a725560e235a41fecde8999196df6c78c0"
+  integrity sha512-kKvt3m4uwzqL0wlkPd09CmljPJGOZZ4D0fP65sqFSvPkMRKhNi+74MgIJ5QxE6SxqB4t4KyUFGg8+n5zjo6hew==
+
 ansis@^3.16.0, ansis@^3.17.0, ansis@^3.3.2:
   version "3.17.0"
   resolved "https://registry.yarnpkg.com/ansis/-/ansis-3.17.0.tgz#fa8d9c2a93fe7d1177e0c17f9eeb562a58a832d7"
@@ -3821,13 +3826,14 @@ cli-truncate@^4.0.0:
     slice-ansi "^5.0.0"
     string-width "^7.0.0"
 
-cli-truncate@^6.0.0, cli-truncate@^6.1.1:
-  version "6.1.1"
-  resolved "https://registry.yarnpkg.com/cli-truncate/-/cli-truncate-6.1.1.tgz#35ae66a040eef357aedcfffd6149d847bf7a2eb1"
-  integrity sha512-06p9vyLahLa4zkGcgsGxU6iEkSOiuI4fhCH6Emhe2lPAcoUv73n72DnODsnHA+5wwXGnV0n9M9/qOQJSjYhFhw==
+cli-truncate@^6.0.0, cli-truncate@^6.2.0:
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/cli-truncate/-/cli-truncate-6.2.1.tgz#c38fb49add6623adf408969c9d13aa14b935b353"
+  integrity sha512-9XyA3V3uYEqGN+KxWsa5fFnE6ONab9+nkyhUzJNRDMxZc13FHooOQYoJ41U/g2rlQoeHoOEGgk2qh0VRKR99TA==
   dependencies:
-    slice-ansi "^9.0.0"
-    string-width "^8.2.0"
+    slice-ansi "^10.0.0"
+    string-width "^8.3.0"
+    strip-ansi "^7.2.0"
 
 cli-width@^4.1.0:
   version "4.1.0"
@@ -6386,12 +6392,12 @@ linkinator@^6.3.0:
     server-destroy "^1.0.1"
     srcset "^5.0.0"
 
-listr2@^11.4.0:
-  version "11.4.0"
-  resolved "https://registry.yarnpkg.com/listr2/-/listr2-11.4.0.tgz#92bdee883d1d1790fb0e26bd499525250c02356d"
-  integrity sha512-N6jpS9lEmqGcWqJqryuOfjPUTn7mcDvG5ndsTlZk4Aohwfywc7deqjscI9lm7K+FHS6anZmazE8/IQxQfVTHZg==
+listr2@^11.4.1:
+  version "11.4.1"
+  resolved "https://registry.yarnpkg.com/listr2/-/listr2-11.4.1.tgz#32a99b9a9d09ea929be5ceb26cb37da915a7fdfb"
+  integrity sha512-Mc8GEdPxl6b7bxFNwUJPOuGlrLSbnudPqF6F2EkgNr9dZQWezIrCfwywoGhy4eIdQvfJgbT7/rITN9S7uX89gQ==
   dependencies:
-    cli-truncate "^6.1.1"
+    cli-truncate "^6.2.0"
     log-update "^8.0.0"
     wrap-ansi "^10.0.2"
 
@@ -7667,17 +7673,17 @@ pkg-dir@^4.1.0:
   dependencies:
     find-up "^4.0.0"
 
-playwright-chromium@^1.64.1:
-  version "1.64.1"
-  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.64.1.tgz#81aec8925514050c0ac5bc08fa231ed189ab0e86"
-  integrity sha512-lvAzvvIRtbHaeLwl7XoUkhSNuWHKshbrYv2sjqYgLQS4SsTTwgSTlg9BwU5LeGxYkHxBXTnKtNDEQdZSOj/01g==
+playwright-chromium@^1.65.1:
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.66.1.tgz#3a4dd7609c9289bb837480164b59d864f5a918ef"
+  integrity sha512-PEeU0lLZ7W/Ii6rPrQbi1z5ry0SCAEpoPMGDBoy8eIXnAAj3s+IO0coGFMG4KXw8JXl5jftBPrthC3tc26wRKA==
   dependencies:
-    playwright-core "1.64.1"
+    playwright-core "1.66.1"
 
-playwright-core@1.64.1:
-  version "1.64.1"
-  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.64.1.tgz#ca9ec82d7da6ced1b2326ec59ef097aaa9a29f94"
-  integrity sha512-BC4s8y6SEVA6Q1rSxZTto8hI1KUI3xXlHGZgvGqP4IqPdI/a6FX9H29IDNz7vKo9l21b6LfYosScPL6M3xxyDQ==
+playwright-core@1.66.1:
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.66.1.tgz#4517860d083771a4db40385c87cdf79653671a97"
+  integrity sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
 
 plist@^3.0.2:
   version "3.1.1"
@@ -8345,6 +8351,14 @@ slash@^5.1.0:
   resolved "https://registry.yarnpkg.com/slash/-/slash-5.1.0.tgz#be3adddcdf09ac38eebe8dcdc7b1a57a75b095ce"
   integrity sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==
 
+slice-ansi@^10.0.0:
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/slice-ansi/-/slice-ansi-10.0.1.tgz#1ac03ae23118ead27245bbe54b22220948656e12"
+  integrity sha512-CJKEH3zwVX4bOnE+bFbmh+JK/YMT9VAazqBsVBTesnYKXlNtz6oVmrhNp1jHrxHzscuUkWiKZpzNzFraZcrorg==
+  dependencies:
+    ansi-styles "^7.0.0"
+    string-width "^8.3.0"
+
 slice-ansi@^5.0.0:
   version "5.0.0"
   resolved "https://registry.yarnpkg.com/slice-ansi/-/slice-ansi-5.0.0.tgz#b73063c57aa96f9cd881654b15294d95d285c42a"
@@ -8550,7 +8564,7 @@ string-width@^7.2.0:
     get-east-asian-width "^1.0.0"
     strip-ansi "^7.1.0"
 
-string-width@^8.1.0:
+string-width@^8.1.0, string-width@^8.3.0:
   version "8.3.0"
   resolved "https://registry.yarnpkg.com/string-width/-/string-width-8.3.0.tgz#f1e85ca6d276ed9226c979c3651fb7abf548fbbe"
   integrity sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ==
@@ -8725,10 +8739,10 @@ supports-terminal-graphics@^0.1.0:
   resolved "https://registry.yarnpkg.com/supports-terminal-graphics/-/supports-terminal-graphics-0.1.0.tgz#1d599d12373e1ac1b8e7f4618888197950401f16"
   integrity sha512-+KdfozhS0Fw8y5Sghw8kkZNGT8nWYzJ1EzcoIvVjxhl+26TJTs26y02yfBgvc1jh5AS/c8jcI3xtahhR95KRyQ==
 
-tabletojson@4.1.16:
-  version "4.1.16"
-  resolved "https://registry.yarnpkg.com/tabletojson/-/tabletojson-4.1.16.tgz#a180ed30766f1b979bd76688974e420667cf577f"
-  integrity sha512-Tw4/aksXIOxRWD7N0CFn5fI9g829BvAH30l5WxmzyxUeSycQJvZzfaNzwEsG1bSunl1znymnP4/xIK2OZc/EOA==
+tabletojson@4.1.17:
+  version "4.1.17"
+  resolved "https://registry.yarnpkg.com/tabletojson/-/tabletojson-4.1.17.tgz#96b35a484d89e9add5d74999dae747c0f776f79b"
+  integrity sha512-MwpQsQiildnZDpgxV1D4/JtS/lRJ61+qbd3zEV40qqGP26i4oXeu8x6F0uad+kk6sLFypj3dxCI6Vbga5AszEQ==
   dependencies:
     cheerio "^1.2.0"
 
