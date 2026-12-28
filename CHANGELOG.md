@@ -1,3 +1,10 @@
+## [4.8.246](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.245...4.8.246) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#2186](https://github.com/jayree/sfdx-jayree-plugin/issues/2186)) ([754e3dc](https://github.com/jayree/sfdx-jayree-plugin/commit/754e3dcd469c9090f18c59b0e4eda456bb837997))
+
 ## [4.8.245](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.244...4.8.245) (2026-12-28)
 
 
