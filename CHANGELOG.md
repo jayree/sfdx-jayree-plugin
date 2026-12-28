@@ -1,3 +1,10 @@
+## [4.8.252](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.251...4.8.252) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump axios from 1.20.0 to 1.23.0 ([#2198](https://github.com/jayree/sfdx-jayree-plugin/issues/2198)) ([9f70bb2](https://github.com/jayree/sfdx-jayree-plugin/commit/9f70bb2b24799de5e3ac92891103299e7ad883f4))
+
 ## [4.8.251](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.250...4.8.251) (2026-12-28)
 
 
