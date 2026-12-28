@@ -12,7 +12,7 @@
     "@jayree/sfdx-plugin-source": "^2.0.19"
   },
   "devDependencies": {
-    "@oclif/plugin-help": "^7.0.6",
+    "@oclif/plugin-help": "^7.0.16",
     "@salesforce/dev-scripts": "^15.0.1",
     "@salesforce/ts-sinon": "^1.4.39",
     "@types/chai": "^4.3.17",
