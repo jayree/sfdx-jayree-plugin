@@ -1,3 +1,10 @@
+## [4.8.255](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.254...4.8.255) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/sfdx-plugin-prettier from 1.3.196 to 1.3.204 ([#2206](https://github.com/jayree/sfdx-jayree-plugin/issues/2206)) ([1934045](https://github.com/jayree/sfdx-jayree-plugin/commit/19340456851cb1f5cac45c820cff0e27227a1b4b))
+
 ## [4.8.254](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.253...4.8.254) (2026-12-28)
 
 
