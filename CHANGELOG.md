@@ -1,3 +1,10 @@
+## [4.8.253](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.252...4.8.253) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump joi from 18.2.9 to 18.3.2 ([#2201](https://github.com/jayree/sfdx-jayree-plugin/issues/2201)) ([84b59aa](https://github.com/jayree/sfdx-jayree-plugin/commit/84b59aa2f002f7a78ebda8d93d2382dc971b83bd))
+
 ## [4.8.252](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.251...4.8.252) (2026-12-28)
 
 
