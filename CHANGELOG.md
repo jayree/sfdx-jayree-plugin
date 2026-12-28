@@ -1,3 +1,10 @@
+## [4.8.249](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.248...4.8.249) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump brace-expansion from 1.1.11 to 1.1.22 ([#2202](https://github.com/jayree/sfdx-jayree-plugin/issues/2202)) ([ce1ce71](https://github.com/jayree/sfdx-jayree-plugin/commit/ce1ce7169e863abfc5fcd9a9bee858c67cd13322))
+
 ## [4.8.248](https://github.com/jayree/sfdx-jayree-plugin/compare/4.8.247...4.8.248) (2026-12-28)
 
 
