@@ -1,3 +1,10 @@
+## [5.0.4](https://github.com/jayree/sfdx-jayree-plugin/compare/5.0.3...5.0.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([#2220](https://github.com/jayree/sfdx-jayree-plugin/issues/2220)) ([8c2b7a7](https://github.com/jayree/sfdx-jayree-plugin/commit/8c2b7a749aa568ba665f27883d8d51961334f7d3))
+
 ## [5.0.3](https://github.com/jayree/sfdx-jayree-plugin/compare/5.0.2...5.0.3) (2026-12-31)
 
 
