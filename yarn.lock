@@ -1285,10 +1285,10 @@
     tslib "^2.9.1"
     wrap-ansi "^10.0.2"
 
-"@jayree/sfdx-plugin-prettier@^2.0.0":
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-prettier/-/sfdx-plugin-prettier-2.0.0.tgz#4a46303b4830b82b1666c2f07826ddb8e35551fe"
-  integrity sha512-YnxzCWiqVUKiFgtFM29WwjZOMnJ0OTCW9lX+c5ZGnWTI40sMp/clC5pvVZbzBIfD2jH+/jzMhmajKYubwibpFQ==
+"@jayree/sfdx-plugin-prettier@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-prettier/-/sfdx-plugin-prettier-3.0.1.tgz#b55d7686e76bc813f15fc4ba3e2c236b09d5bc31"
+  integrity sha512-u7IA9FbIZYEu7gkXtUZzIjRcO6Vm7cskT2ayS1sLQkT8T7Mr+eVWA9xG5XWr7gumaVlIUv6Hheo7Q6g2XO604A==
   dependencies:
     "@jayree/changelog" "^1.2.54"
     "@oclif/core" "^5.1.7"
@@ -1296,14 +1296,14 @@
     "@salesforce/core" "^9.4.0"
     "@salesforce/kit" "^4.0.12"
     "@salesforce/sf-plugins-core" "^13.0.15"
-    "@salesforce/source-deploy-retrieve" "^13.20.0"
+    "@salesforce/source-deploy-retrieve" "^13.20.1"
     cli-progress "^3.12.0"
     debug "^4.4.1"
     fs-extra "^11.4.0"
     ignore "^7.0.18"
     prettier "^3.10.3"
-    prettier-plugin-apex "^2.3.0"
-    tslib "^2.8.1"
+    prettier-plugin-apex "^3.0.0"
+    tslib "^2.9.1"
 
 "@jayree/sfdx-plugin-source@^2.0.30":
   version "2.0.30"
@@ -2012,25 +2012,25 @@
     "@pnpm/network.ca-file" "^1.0.1"
     config-chain "^1.1.11"
 
-"@prettier-apex/apex-ast-serializer-darwin-arm64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-arm64/-/apex-ast-serializer-darwin-arm64-2.3.0.tgz#32b8a14adca3d8f926a8683cf127841706804e05"
-  integrity sha512-o2V3yYUHAj6v+xXYCgLzvvqKNrpV3VO4ZHdbLNkZm+ilSfa8CLu5HDB4+YMZVLgED0YLAHCNYdo6l1UaLS1WhQ==
+"@prettier-apex/apex-ast-serializer-darwin-arm64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-arm64/-/apex-ast-serializer-darwin-arm64-3.0.0.tgz#c1bf169190b7757a5c78abbee0f041b94ec1350a"
+  integrity sha512-Krx8UCRiKWU/EjzPKKFszhvNor0+Zfn7PjoXbxTBC8oSC+f7KloUXnjSyPI+wxOysbQceRK7V3kV+98EO41LEA==
 
-"@prettier-apex/apex-ast-serializer-darwin-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-x64/-/apex-ast-serializer-darwin-x64-2.3.0.tgz#07f13e97c69cc160d123acf69d483f23b0974c5e"
-  integrity sha512-5RlADJkonU7ldQvdi2RfYP4RmxuXs5PzoSRFjbCnVfyIWExF7pM5eEHoGGpTOFmxmDivI4AjsK5m9WSCwrFBBA==
+"@prettier-apex/apex-ast-serializer-darwin-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-x64/-/apex-ast-serializer-darwin-x64-3.0.0.tgz#4e51641f218ef740c66906155432b0db2968c0fc"
+  integrity sha512-8qkYgI04agW+5DaUfYdNms7DHJCzk1dqV+zPya5yQHHhZFqL3B48W9nwBxQFwj7G7IN7Y4atkpEx5cdFxLAbrQ==
 
-"@prettier-apex/apex-ast-serializer-linux-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-linux-x64/-/apex-ast-serializer-linux-x64-2.3.0.tgz#611de104b0756a69f42f677b100288ad744ceda9"
-  integrity sha512-NXqzeg/Rb1jaduI7sMfez/I5rl+2vZNWTcQSpgkt7artQ/jah41etAolMe7FYof3j8R0s1pwzY7zkLmLdYVBkw==
+"@prettier-apex/apex-ast-serializer-linux-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-linux-x64/-/apex-ast-serializer-linux-x64-3.0.0.tgz#a73a94fa23d235ca7faacc2e84f1b48cac960376"
+  integrity sha512-I+w8nhpYUsyB9w4Dgspw3D3yaFn9Jh6/bpXUR+kVZ3NMxgP0bFjPfnYyfBfN0u5Iz5h1KFz4Cz4qw+QFnL685w==
 
-"@prettier-apex/apex-ast-serializer-win32-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-win32-x64/-/apex-ast-serializer-win32-x64-2.3.0.tgz#0a6e9a0ee1ec6a16bd043fa75141ea52c458410a"
-  integrity sha512-4wXOWPNQuM0FVpVOJG5XTNm7qV0CQOmlsq7XxUPIXvYq/fJ4gMxdII8pLVBe2qQdH22SAiVSLPSFggzCZ5GwyQ==
+"@prettier-apex/apex-ast-serializer-win32-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-win32-x64/-/apex-ast-serializer-win32-x64-3.0.0.tgz#86a1292f5f57e2b69c3f79bc3946b14974be62d7"
+  integrity sha512-rQLgIXeEYp7we1yy1V9TyuG2I3sbR2M8y/3b6TOxa5cl1TgdwrVpaglAuAlT6Z9kifhmx2a/8re/ELP/TWggVQ==
 
 "@prettier/plugin-xml@^3.4.2":
   version "3.4.2"
@@ -2165,10 +2165,32 @@
     cli-progress "^3.12.0"
     terminal-link "^3.0.0"
 
-"@salesforce/source-deploy-retrieve@13.20.0", "@salesforce/source-deploy-retrieve@^13.15.2", "@salesforce/source-deploy-retrieve@^13.20.0":
+"@salesforce/source-deploy-retrieve@13.20.0":
   version "13.20.0"
   resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.20.0.tgz#f1c69720e599c9eb801f1ebb5ed20d232f52d789"
   integrity sha512-wbyS8fIOIyRtjI7s5Yxy05IRseOsrzgYJNIjaJj19qByv+ePI0/8mDjkLgJ5gPRJ0o3CRQHlDjeaTOntbURsow==
+  dependencies:
+    "@salesforce/core" "^9.6.0"
+    "@salesforce/kit" "^4.0.9"
+    "@salesforce/ts-types" "^3.2.4"
+    "@salesforce/types" "^1.9.0"
+    fast-levenshtein "^3.0.0"
+    fast-xml-parser "^5.12.1"
+    form-data "^4.0.6"
+    got "^11.8.6"
+    graceful-fs "^4.2.11"
+    ignore "^5.3.2"
+    jszip "^3.10.2"
+    mime "2.6.0"
+    minimatch "^11.0.10"
+    proxy-agent "^8.0.3"
+    tar-stream "^3.2.1"
+    yaml "^2.9.1"
+
+"@salesforce/source-deploy-retrieve@^13.15.2", "@salesforce/source-deploy-retrieve@^13.20.0", "@salesforce/source-deploy-retrieve@^13.20.1":
+  version "13.20.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.20.1.tgz#31c9c573a96b3065a80cc9074df88681f939f1f8"
+  integrity sha512-IKsuZr67dqx02knBQh1Iab0jffLceN64zLfP9ysQZT8yKrinMCn/2qd/EPRYbXLamxfwTpBITcnQ8Y8Za+3UCw==
   dependencies:
     "@salesforce/core" "^9.6.0"
     "@salesforce/kit" "^4.0.9"
@@ -7721,18 +7743,18 @@ prelude-ls@^1.2.1:
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
 
-prettier-plugin-apex@^2.3.0:
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/prettier-plugin-apex/-/prettier-plugin-apex-2.3.0.tgz#9a403f32334c2b75c4ad37ff84ed7b1152a886be"
-  integrity sha512-OSDeEeoQRAsKOKDZMJkxX5rqHXsxJGK8Pt5Vwws4afKP9XjrDBhw+AIz9vWhOgTtgBM4GFQ8WAeOfDcygNsQPQ==
+prettier-plugin-apex@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/prettier-plugin-apex/-/prettier-plugin-apex-3.0.0.tgz#28121349fca4a8f772192758e9fb21a4d47f9f8e"
+  integrity sha512-LMxcfboMQFrCasjAtW6JGtlFpNswUeGlLug0yr8BrG+s6xUnYsY9EGblZEcOZeGqJ7KiIvj66Dh0suGEzSnuPQ==
   dependencies:
     jest-docblock "^30.0.0"
     wait-on "^9.0.0"
   optionalDependencies:
-    "@prettier-apex/apex-ast-serializer-darwin-arm64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-darwin-x64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-linux-x64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-win32-x64" "2.3.0"
+    "@prettier-apex/apex-ast-serializer-darwin-arm64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-darwin-x64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-linux-x64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-win32-x64" "3.0.0"
 
 prettier@^2.8.8:
   version "2.8.8"
