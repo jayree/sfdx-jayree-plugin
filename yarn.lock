@@ -1226,7 +1226,7 @@
   resolved "https://registry.yarnpkg.com/@istanbuljs/schema/-/schema-0.1.3.tgz#e45e384e4b8ec16bce2fd903af78450f6bf7ec98"
   integrity sha512-ZXRY4jNvVgSVQ8DL3LTcakaAtXwTVUxE81hslsyD2AtoXW/wVob10HkOJ1X/pAlcI7D+2YoZKg5do8G/w6RYgA==
 
-"@jayree/changelog@^1.2.53", "@jayree/changelog@^1.2.54":
+"@jayree/changelog@^1.2.54":
   version "1.2.54"
   resolved "https://registry.yarnpkg.com/@jayree/changelog/-/changelog-1.2.54.tgz#d1471f2a72044ca51116fd7ffb6344956e0dd673"
   integrity sha512-Ov9elF3Q+iQcOxhKVDKt4Fm/txeWPWasnXDOa07zZwaE8mQ/lJaeNWWh0SGMv3Ok0i5XZevQ00Ryz6uDGLMUvA==
@@ -1238,17 +1238,17 @@
     semver "^7.8.6"
     semver-compare "^1.0.0"
 
-"@jayree/sfdx-plugin-manifest@^6.6.13":
-  version "6.6.13"
-  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-manifest/-/sfdx-plugin-manifest-6.6.13.tgz#d61539bbf88e6dee44199b54e412532f058c9366"
-  integrity sha512-HdyOAoxFxG+wcwe39pxds7O6umoJQropDkJdp1rbLBGLZpVCzByRO4xIsrgRk1uWk74LZgr0+38ztUDDP+VHUg==
+"@jayree/sfdx-plugin-manifest@^6.7.3":
+  version "6.7.3"
+  resolved "https://registry.yarnpkg.com/@jayree/sfdx-plugin-manifest/-/sfdx-plugin-manifest-6.7.3.tgz#5e45399a7d6fbc0b67a0cf1220b9edef86d70791"
+  integrity sha512-dXeRDFbBT3G7hkoFevJ7LlU+vsIo9ivMtTr/aHurv2PVlDjH3/zpKkDxGnfrVe+b+yeSpyh144CiOSbFjFlkMg==
   dependencies:
-    "@jayree/changelog" "^1.2.53"
+    "@jayree/changelog" "^1.2.54"
     "@oclif/core" "^5.1.20"
     "@salesforce/core" "^9.8.0"
     "@salesforce/kit" "^4.0.12"
     "@salesforce/sf-plugins-core" "^13.0.15"
-    "@salesforce/source-deploy-retrieve" "13.18.0"
+    "@salesforce/source-deploy-retrieve" "13.20.0"
     "@salesforce/source-tracking" "8.1.17"
     "@salesforce/ts-types" "^3.2.4"
     fast-deep-equal "^3.1.5"
@@ -2165,29 +2165,7 @@
     cli-progress "^3.12.0"
     terminal-link "^3.0.0"
 
-"@salesforce/source-deploy-retrieve@13.18.0":
-  version "13.18.0"
-  resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.18.0.tgz#dfe93df16314e4134ac6f82f5a6a0dc212840352"
-  integrity sha512-24CqTOOXRunUICQPXY9HwwfZ6PIfH9yA/q7txV9UDeKQRU9dVM+Zu2jFobb7rIjfu4lormdcwFY87tXfwDLaKQ==
-  dependencies:
-    "@salesforce/core" "^9.6.0"
-    "@salesforce/kit" "^4.0.9"
-    "@salesforce/ts-types" "^3.2.4"
-    "@salesforce/types" "^1.9.0"
-    fast-levenshtein "^3.0.0"
-    fast-xml-parser "^5.12.1"
-    form-data "^4.0.6"
-    got "^11.8.6"
-    graceful-fs "^4.2.11"
-    ignore "^5.3.2"
-    jszip "^3.10.2"
-    mime "2.6.0"
-    minimatch "^11.0.10"
-    proxy-agent "^8.0.3"
-    tar-stream "^3.2.1"
-    yaml "^2.9.1"
-
-"@salesforce/source-deploy-retrieve@^13.15.2", "@salesforce/source-deploy-retrieve@^13.20.0":
+"@salesforce/source-deploy-retrieve@13.20.0", "@salesforce/source-deploy-retrieve@^13.15.2", "@salesforce/source-deploy-retrieve@^13.20.0":
   version "13.20.0"
   resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.20.0.tgz#f1c69720e599c9eb801f1ebb5ed20d232f52d789"
   integrity sha512-wbyS8fIOIyRtjI7s5Yxy05IRseOsrzgYJNIjaJj19qByv+ePI0/8mDjkLgJ5gPRJ0o3CRQHlDjeaTOntbURsow==
